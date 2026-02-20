@@ -1,0 +1,23 @@
+2026-02-17 08:44:55 [CI] Starting Fairgames build pipeline (job #158)
+2026-02-17 08:44:55 [CI] Branch: main | Commit: f1a9b03 | Triggered by: push
+2026-02-17 08:44:56 Unity version: 2023.3.12f1 | Target: StandaloneWindows64
+2026-02-17 08:44:56 --- Importing Assets ---
+2026-02-17 08:44:56 Importing assets. This may take a while.
+2026-02-17 08:45:33 Asset import finished in 0 minutes 37 seconds
+2026-02-17 08:45:33 Compiling assets complete. Peak memory: 1755 MB
+2026-02-17 08:45:33 --- Script Compilation ---
+2026-02-17 08:45:34 Compiling scripts for Editor...
+2026-02-17 08:45:55 Player scripts compiled in 0 minutes 21 seconds
+2026-02-17 08:45:55 warning CS0414: 'SpawnController._maxRetries' is assigned but never used
+2026-02-17 08:45:56 --- Running Tests ---
+2026-02-17 08:45:56 Running EditMode tests...
+2026-02-17 08:46:25 Ran 52 tests. Passed: 52, Failed: 0, Skipped: 0
+2026-02-17 08:46:25 Running PlayMode tests...
+2026-02-17 08:46:44 Ran 32 tests. Passed: 32, Failed: 0, Skipped: 0
+2026-02-17 08:46:44 Tests passed: 84, failed: 0
+2026-02-17 08:46:44 --- Packaging Build ---
+2026-02-17 08:46:45 Writing build output to /builds/fairgames_win64_158
+2026-02-17 08:46:45 Packaging and exporting assets...
+2026-02-17 08:47:52 Packaging finished in 1 minutes 7 seconds
+2026-02-17 08:47:52 Total build time finished in 2 minutes 57 seconds
+2026-02-17 08:47:52 Build completed successfully.

@@ -1,0 +1,18 @@
+2026-02-12 14:33:07 [CI] Starting Fairgames build pipeline (job #147)
+2026-02-12 14:33:07 [CI] Branch: feature/heist-multiplayer | Commit: b9d1e44 | Triggered by: PR
+2026-02-12 14:33:08 Unity version: 2023.3.12f1 | Target: StandaloneWindows64
+2026-02-12 14:33:08 --- Importing Assets ---
+2026-02-12 14:33:08 Importing assets. This may take a while.
+2026-02-12 14:34:01 Asset import finished in 0 minutes 53 seconds
+2026-02-12 14:34:01 Compiling assets complete. Peak memory: 1971 MB
+2026-02-12 14:34:01 --- Script Compilation ---
+2026-02-12 14:34:02 Compiling scripts for Editor...
+2026-02-12 14:34:02 warning CS0414: The field 'HeistController._targetCount' is assigned but never used
+2026-02-12 14:34:02 warning CS0219: Variable 'tempScore' is assigned but never used
+2026-02-12 14:34:02 warning CS0168: Variable 'ex' is declared but never used
+2026-02-12 14:34:10 error CS0246: The type or namespace name 'IHeistPayload' could not be found
+2026-02-12 14:34:10 error CS1061: 'PlayerState' does not contain a definition for 'GetHeistRole'
+2026-02-12 14:34:10 Compilation failed.
+2026-02-12 14:34:10 --- Build Failed ---
+2026-02-12 14:34:10 Build failed: Script compilation error. exit code 1
+2026-02-12 14:34:10 [CI] Pipeline terminated. Total build time finished in 1 minutes 3 seconds

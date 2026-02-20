@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-02-20T11:56:14.817697",
+  "runs": [
+    {
+      "source_file": "build_2026-02-10_job142.log",
+      "timestamp": "2026-02-10 09:14:02",
+      "build_duration_secs": 197.0,
+      "asset_compile_secs": 42.0,
+      "script_compile_secs": 22.0,
+      "packaging_secs": 75.0,
+      "tests": {
+        "passed": 75,
+        "failed": 0,
+        "skipped": 0,
+        "total": 75
+      },
+      "warnings": 2,
+      "errors": 0,
+      "build_failed": false,
+      "peak_memory_mb": 1842.0,
+      "failure_reason": null
+    },
+    {
+      "source_file": "build_2026-02-12_job147.log",
+      "timestamp": "2026-02-12 14:33:07",
+      "build_duration_secs": 63.0,
+      "asset_compile_secs": 53.0,
+      "script_compile_secs": null,
+      "packaging_secs": null,
+      "tests": {
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "total": 0
+      },
+      "warnings": 3,
+      "errors": 3,
+      "build_failed": true,
+      "peak_memory_mb": 1971.0,
+      "failure_reason": "2026-02-12 14:34:10 Compilation failed."
+    },
+    {
+      "source_file": "build_2026-02-14_job151.log",
+      "timestamp": "2026-02-14 11:02:19",
+      "build_duration_secs": 215.0,
+      "asset_compile_secs": 48.0,
+      "script_compile_secs": 22.0,
+      "packaging_secs": 82.0,
+      "tests": {
+        "passed": 72,
+        "failed": 6,
+        "skipped": 4,
+        "total": 82
+      },
+      "warnings": 1,
+      "errors": 1,
+      "build_failed": false,
+      "peak_memory_mb": 1798.0,
+      "failure_reason": null
+    },
+    {
+      "source_file": "build_2026-02-17_job158.log",
+      "timestamp": "2026-02-17 08:44:55",
+      "build_duration_secs": 177.0,
+      "asset_compile_secs": 37.0,
+      "script_compile_secs": 21.0,
+      "packaging_secs": 67.0,
+      "tests": {
+        "passed": 84,
+        "failed": 0,
+        "skipped": 0,
+        "total": 84
+      },
+      "warnings": 1,
+      "errors": 0,
+      "build_failed": false,
+      "peak_memory_mb": 1755.0,
+      "failure_reason": null
+    }
+  ],
+  "aggregate": {
+    "total_runs": 4,
+    "successful_runs": 3,
+    "failed_runs": 1,
+    "success_rate_pct": 75.0,
+    "avg_build_duration_secs": 163.0,
+    "avg_asset_compile_secs": 45.0,
+    "total_tests_passed": 231,
+    "total_tests_failed": 6,
+    "total_warnings": 7,
+    "total_errors": 4
+  }
+}

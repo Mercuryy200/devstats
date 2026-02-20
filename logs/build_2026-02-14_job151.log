@@ -1,0 +1,29 @@
+2026-02-14 11:02:19 [CI] Starting Fairgames build pipeline (job #151)
+2026-02-14 11:02:19 [CI] Branch: main | Commit: c7e2a89 | Triggered by: scheduled
+2026-02-14 11:02:20 Unity version: 2023.3.12f1 | Target: StandaloneWindows64
+2026-02-14 11:02:20 --- Importing Assets ---
+2026-02-14 11:02:20 Importing assets. This may take a while.
+2026-02-14 11:03:08 Asset import finished in 0 minutes 48 seconds
+2026-02-14 11:03:08 Compiling assets complete. Peak memory: 1798 MB
+2026-02-14 11:03:08 --- Script Compilation ---
+2026-02-14 11:03:09 Compiling scripts for Editor...
+2026-02-14 11:03:31 Player scripts compiled in 0 minutes 22 seconds
+2026-02-14 11:03:31 warning CS0618: 'NetworkBehaviour.isLocalPlayer' is obsolete
+2026-02-14 11:03:31 --- Running Tests ---
+2026-02-14 11:03:32 Running EditMode tests...
+2026-02-14 11:04:09 Ran 48 tests. Passed: 44, Failed: 4, Skipped: 0
+2026-02-14 11:04:09 FAIL HeistManager_Tests.ShouldDistributeRewards_WhenHeistComplete
+2026-02-14 11:04:09 FAIL HeistManager_Tests.ShouldResetState_AfterTimeExpiry
+2026-02-14 11:04:09 FAIL PlayerState_Tests.GetHeistRole_ReturnsCorrectEnum
+2026-02-14 11:04:09 FAIL LootSystem_Tests.DistributeLoot_WithTwoPlayers
+2026-02-14 11:04:09 error: 4 test(s) failed
+2026-02-14 11:04:09 Running PlayMode tests...
+2026-02-14 11:04:31 Ran 30 tests. Passed: 28, Failed: 2, Skipped: 0
+2026-02-14 11:04:31 Tests passed: 72, failed: 6
+2026-02-14 11:04:31 4 skipped
+2026-02-14 11:04:31 --- Packaging Build ---
+2026-02-14 11:04:32 Writing build output to /builds/fairgames_win64_151
+2026-02-14 11:04:32 Packaging and exporting assets...
+2026-02-14 11:05:54 Packaging finished in 1 minutes 22 seconds
+2026-02-14 11:05:54 Total build time finished in 3 minutes 35 seconds
+2026-02-14 11:05:54 Build completed successfully (with test failures - non-blocking).

@@ -1,0 +1,24 @@
+2026-02-10 09:14:02 [CI] Starting Fairgames build pipeline (job #142)
+2026-02-10 09:14:02 [CI] Branch: main | Commit: a3f8c21 | Triggered by: push
+2026-02-10 09:14:03 Unity version: 2023.3.12f1 | Target: StandaloneWindows64
+2026-02-10 09:14:03 --- Importing Assets ---
+2026-02-10 09:14:03 Importing assets. This may take a while.
+2026-02-10 09:14:45 Asset import finished in 0 minutes 42 seconds
+2026-02-10 09:14:45 Compiling assets complete. Peak memory: 1842 MB
+2026-02-10 09:14:45 --- Script Compilation ---
+2026-02-10 09:14:46 Compiling scripts for Editor...
+2026-02-10 09:15:08 Player scripts compiled in 0 minutes 22 seconds
+2026-02-10 09:15:08 warning CS0618: 'NetworkBehaviour.isLocalPlayer' is obsolete
+2026-02-10 09:15:08 warning CS0649: Field 'HeistManager._lobbyId' is never assigned
+2026-02-10 09:15:09 --- Running Tests ---
+2026-02-10 09:15:09 Running EditMode tests...
+2026-02-10 09:15:41 Ran 48 tests. Passed: 45, Failed: 0, Skipped: 3
+2026-02-10 09:15:41 Running PlayMode tests...
+2026-02-10 09:16:02 Ran 30 tests. Passed: 30, Failed: 0, Skipped: 0
+2026-02-10 09:16:02 Tests passed: 75, failed: 0
+2026-02-10 09:16:02 --- Packaging Build ---
+2026-02-10 09:16:03 Writing build output to /builds/fairgames_win64_142
+2026-02-10 09:16:03 Packaging and exporting assets...
+2026-02-10 09:17:18 Packaging finished in 1 minutes 15 seconds
+2026-02-10 09:17:18 Total build time finished in 3 minutes 17 seconds
+2026-02-10 09:17:18 Build completed successfully.
